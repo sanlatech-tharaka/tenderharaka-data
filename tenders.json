@@ -1,7 +1,19 @@
 {
-  "generated_at": "2026-12-16T16:48:39.497023+00:00",
+  "generated_at": "2026-12-16T23:49:48.644772+00:00",
   "source_note": "Public procurement notices aggregated from official Government of Kenya portals.",
   "tenders": [
+    {
+      "title": "Tender for proposed  Construction of 50m3  water tank in Tarakwet  and piping in Kamara  Ward, Kuresoi North Sub  County.",
+      "entity": "",
+      "category": "Construction/Works",
+      "county": "Nakuru",
+      "deadline": "2026-12-18",
+      "agpo": "",
+      "url": "https://tenders.go.ke/tenders/317055",
+      "source": "tenders.go.ke",
+      "summary": "",
+      "first_seen": "2026-12-16T23:49:46.184706+00:00"
+    },
     {
       "title": "Tender for Proposed  Rehabilitation of Mukinyai  Migaa and Molo Town  Roads in Molo Ward,  Molo Sub County.",
       "entity": "",
@@ -709,18 +721,6 @@
       "source": "tenders.go.ke",
       "summary": "",
       "first_seen": "2026-12-15T09:39:41.963666+00:00"
-    },
-    {
-      "title": "SUPPLY AND DELIVERY OF MOBILE PHONES",
-      "entity": "",
-      "category": "Supply of Goods",
-      "county": "",
-      "deadline": "2026-12-16",
-      "agpo": "",
-      "url": "https://tenders.go.ke/tenders/316251",
-      "source": "tenders.go.ke",
-      "summary": "",
-      "first_seen": "2026-12-15T09:39:41.962857+00:00"
     }
   ]
 }
