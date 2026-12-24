@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-24T13:26:14.060690+00:00",
+  "generated_at": "2026-12-24T22:34:22.204772+00:00",
   "source_note": "Public procurement notices aggregated from official Government of Kenya portals.",
   "tenders": [
+    {
+      "title": "PROPOSED OPENING, GRADING AND CULVERT INSTALLATION OF SINJO CHEMWAPIT -CHEPOLET-SALAWA ROAD",
+      "entity": "",
+      "category": "Construction/Works",
+      "county": "West Pokot",
+      "deadline": "2026-12-28",
+      "agpo": "",
+      "url": "https://tenders.go.ke/tenders/317837",
+      "source": "tenders.go.ke",
+      "summary": "",
+      "first_seen": "2026-12-24T22:34:19.099624+00:00"
+    },
+    {
+      "title": "Excavator works, Grading, culverts, scour checks and drift installation of Lomut-Annet-Ptirap Road",
+      "entity": "",
+      "category": "Construction/Works",
+      "county": "West Pokot",
+      "deadline": "2026-12-28",
+      "agpo": "",
+      "url": "https://tenders.go.ke/tenders/317838",
+      "source": "tenders.go.ke",
+      "summary": "",
+      "first_seen": "2026-12-24T22:34:19.098396+00:00"
+    },
     {
       "title": "PROPOSED GRADING, GRAVELLING AND CULVERT INSTALLATION OF CHUMNI- ATACHA-KAPTARIN-ATACHA-NAKWANGAMORU-SEREWO ROAD.",
       "entity": "",
@@ -697,30 +721,6 @@
       "source": "tenders.go.ke",
       "summary": "",
       "first_seen": "2026-12-22T13:38:54.076501+00:00"
-    },
-    {
-      "title": "INSTALLATION, TESTING AND COMMISSIONING OF CCTV SURVEILLANCE ALONG GALANA CATHOLIC ROAD",
-      "entity": "",
-      "category": "Security",
-      "county": "Makueni",
-      "deadline": "2026-12-24",
-      "agpo": "",
-      "url": "https://tenders.go.ke/tenders/317731",
-      "source": "tenders.go.ke",
-      "summary": "",
-      "first_seen": "2026-12-22T13:38:54.075260+00:00"
-    },
-    {
-      "title": "PPRA/DISP/OT/001/2026-2027 – Tender for Disposal of Motor Vehicle",
-      "entity": "PPRA-listed entity",
-      "category": "Transport",
-      "county": "",
-      "deadline": "",
-      "agpo": "",
-      "url": "https://ppra.go.ke/disposal-of-motor-vehicle/",
-      "source": "ppra.go.ke",
-      "summary": "",
-      "first_seen": "2026-11-12T14:46:54.952724+00:00"
     }
   ]
 }
